@@ -1,0 +1,1 @@
+python scripts/zero_agent.py --num_envs 4 --task Template-Go2backflip-v0
